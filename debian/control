@@ -9,7 +9,7 @@ Homepage: https://kubeos.in/
 
 Package: kubeos-containerd
 Architecture: all
-Depends: ${misc:Depends}, containerd.io, kubeos-pause-image
+Depends: ${misc:Depends}, containerd.io (= 2.4.2-4~debian.13~trixie), kubeos-pause-image
 Description: KubeOS: containerd configuration for a Kubernetes node
  Generates /etc/containerd/config.toml from `containerd config default` and patches the two
  values a Kubernetes node needs: the systemd cgroup driver, and the sandbox (pause) image

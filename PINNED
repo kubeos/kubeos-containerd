@@ -1,0 +1,15 @@
+# The containerd version a KubeOS node runs, and the exact file that carries it.
+#
+# FORMAT: <binary package> <version> <sha256 of the amd64 .deb>
+#
+# The deb is the upstream Docker package from
+#   https://download.docker.com/linux/debian/dists/trixie/pool/stable/amd64/
+# copied into the KubeOS archive BYTE FOR BYTE - not rebuilt, not re-versioned.
+# KubeOS therefore controls when containerd moves: `apt upgrade` on a node can only
+# reach a version listed here, because the Docker repository is not configured on a
+# KubeOS node at all.
+#
+# To move containerd: edit the upstream line in bin/mirror.sh, update this file with
+# the new version and hash from the upstream Packages index, bump debian/changelog,
+# build, publish the metapackage, then run bin/mirror.sh. Nothing else changes.
+containerd.io 2.4.2-4~debian.13~trixie a23e96d1dda8900cc46b96d4f41c73222c3a706a6a593e98f6095a916662bf02
