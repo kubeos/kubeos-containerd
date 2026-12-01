@@ -1,3 +1,14 @@
+kubeos-containerd (0.1.0-7) trixie; urgency=medium
+
+  * Pin containerd.io to 2.4.2-4~debian.13~trixie, the version the ISO has been
+    built and tested with. The deb is mirrored in repo.kubeos.in byte for byte and
+    the Docker repository is no longer configured on a node, so `apt upgrade` can
+    only reach a containerd KubeOS has vetted. This is the same model as
+    kubeos-kubernetes: a containerd CVE now has a path (publish a new pin + mirror),
+    and two builds of the same commit install the same containerd.
+
+ -- KubeOS <mail@kubeos.in>  Wed, 02 Dec 2026 02:55:00 +0530
+
 kubeos-containerd (0.1.0-6) trixie; urgency=medium
 
   * Relicensed to AGPL-3.0: this package's own code is now under the GNU Affero
