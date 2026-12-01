@@ -36,6 +36,8 @@ pins it with `=`.
 
 ## Licence
 
+This repository's own work is licensed Apache-2.0 (see `LICENSE`).
+
 The `containerd.io` deb that `bin/mirror.sh` mirrors is the upstream containerd.io package,
 licensed Apache-2.0, copied byte for byte. Its copyright file is installed on a
 node at `/usr/share/doc/containerd.io/copyright`.
